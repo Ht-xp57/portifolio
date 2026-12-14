@@ -1,0 +1,222 @@
+/* ===== Variáveis de cor do tema claro ===== */
+:root {
+  --fundo: #f7f8fa;
+  --superficie: #ffffff;
+  --texto: #1c2333;
+  --texto-suave: #5a6478;
+  --destaque: #2563eb;
+  --borda: #e2e6ee;
+}
+
+/* ===== Variáveis do tema escuro (ativado pelo botão) ===== */
+body.escuro {
+  --fundo: #0f1420;
+  --superficie: #171e2e;
+  --texto: #eef1f8;
+  --texto-suave: #a7b0c4;
+  --destaque: #5b8cff;
+  --borda: #27314a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* ===== Cabeçalho ===== */
+.cabecalho {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 24px;
+  background: var(--superficie);
+  border-bottom: 1px solid var(--borda);
+}
+
+.logo {
+  font-weight: bold;
+  color: var(--texto);
+  text-decoration: none;
+  margin-right: auto;
+}
+
+.menu {
+  display: flex;
+  gap: 18px;
+}
+
+.menu a {
+  color: var(--texto-suave);
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: var(--destaque);
+}
+
+#botao-tema {
+  border: 1px solid var(--borda);
+  background: var(--fundo);
+  border-radius: 999px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* ===== Layout geral ===== */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.secao {
+  padding: 48px 0 8px;
+}
+
+.secao h2 {
+  margin-bottom: 16px;
+}
+
+.secao p {
+  color: var(--texto-suave);
+  margin-bottom: 12px;
+}
+
+/* ===== Seção inicial ===== */
+.inicio {
+  padding: 72px 0 40px;
+}
+
+.saudacao {
+  color: var(--destaque);
+  font-weight: bold;
+}
+
+.inicio h1 {
+  font-size: 44px;
+  margin: 6px 0 14px;
+}
+
+.resumo {
+  color: var(--texto-suave);
+  max-width: 620px;
+  margin-bottom: 24px;
+}
+
+/* ===== Botões ===== */
+.botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.botao {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 1px solid var(--destaque);
+  border-radius: 999px;
+  color: var(--destaque);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.botao.principal {
+  background: var(--destaque);
+  color: #ffffff;
+}
+
+.botao:hover {
+  opacity: 0.85;
+}
+
+/* ===== Habilidades ===== */
+.habilidades {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.habilidades li {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: 14px;
+}
+
+/* ===== Cartões de projetos ===== */
+.projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.cartao {
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.cartao h3 {
+  margin-bottom: 8px;
+}
+
+.cartao p {
+  font-size: 15px;
+}
+
+.tecnologias {
+  font-size: 13px;
+  font-weight: bold;
+  color: var(--destaque);
+}
+
+.cartao a {
+  color: var(--destaque);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.em-breve {
+  color: var(--texto-suave);
+  font-size: 14px;
+  font-style: italic;
+}
+
+/* ===== Contato e rodapé ===== */
+.contato {
+  padding-bottom: 56px;
+}
+
+.rodape {
+  border-top: 1px solid var(--borda);
+  padding: 20px 24px;
+  text-align: center;
+  color: var(--texto-suave);
+  font-size: 14px;
+}
+
+/* ===== Ajustes para celular ===== */
+@media (max-width: 640px) {
+  .menu {
+    display: none;
+  }
+
+  .inicio h1 {
+    font-size: 34px;
+  }
+}
